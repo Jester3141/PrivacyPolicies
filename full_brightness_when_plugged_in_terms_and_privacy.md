@@ -3,7 +3,7 @@
 **Effective date:** December 22, 2026
 
 This document covers the Android app Full Brightness When Plugged In (package name `com.jester3141`,
-"the app"), published by [DEVELOPER NAME] ("we", "us").
+"the app"), published by Michael Tomer ("we", "us").
 
 - [Privacy Policy](#privacy-policy)
 - [Terms of Service](#terms-of-service)
@@ -108,4 +108,4 @@ the app after that date, you accept the updated terms.
 
 ## Contact
 
-Questions about this policy or these terms? Contact [DEVELOPER NAME] at [CONTACT EMAIL].
+Questions about this policy or these terms? Contact Michael Tomer at [jester3141@gmail.com](mailto:jester3141@gmail.com).
